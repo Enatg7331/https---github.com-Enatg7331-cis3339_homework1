@@ -1,0 +1,13 @@
+{
+  "name": "cis3339-homework1",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/server.js"
+  }
+}
